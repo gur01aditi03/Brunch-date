@@ -1,0 +1,468 @@
+:root {
+
+--pink: #ff8fab;
+--soft-pink: #ffd6e0;
+--cream: #fff8f0;
+--rose: #ff5d8f;
+--white: #ffffff;
+--text: #5a3d45;
+
+}
+
+
+* {
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+
+}
+
+
+body {
+
+min-height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+
+linear-gradient(
+135deg,
+#ffe5ec,
+#fff1e6,
+#f8edff
+);
+
+color:var(--text);
+
+}
+
+
+/* BACKGROUND ANIMATION */
+
+.background {
+
+position:fixed;
+width:100%;
+height:100%;
+z-index:-2;
+
+background:
+
+radial-gradient(circle at top left,
+rgba(255,255,255,.8),
+transparent 40%),
+
+radial-gradient(circle at bottom right,
+rgba(255,143,171,.4),
+transparent 40%);
+
+animation:bgMove 10s infinite alternate;
+
+}
+
+
+@keyframes bgMove {
+
+from {
+
+transform:scale(1);
+
+}
+
+to {
+
+transform:scale(1.1);
+
+}
+
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+
+width:100%;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+
+}
+
+
+
+/* PAGE CONTROL */
+
+.page {
+
+display:none;
+width:100%;
+max-width:600px;
+
+}
+
+
+.page.active {
+
+display:block;
+animation:fadeIn .8s ease;
+
+}
+
+
+@keyframes fadeIn {
+
+from {
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to {
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* CARD */
+
+.card {
+
+background:
+
+rgba(255,255,255,.75);
+
+backdrop-filter:blur(15px);
+
+border-radius:35px;
+
+padding:45px 35px;
+
+text-align:center;
+
+box-shadow:
+
+0 20px 50px rgba(255,105,135,.18);
+
+border:
+
+1px solid rgba(255,255,255,.8);
+
+}
+
+
+/* HEADINGS */
+
+
+h1 {
+
+font-family:'Pacifico', cursive;
+
+font-size:45px;
+
+color:var(--rose);
+
+margin-bottom:20px;
+
+}
+
+
+h2 {
+
+font-size:30px;
+
+color:var(--rose);
+
+margin-bottom:20px;
+
+}
+
+
+h3 {
+
+font-size:24px;
+
+color:var(--rose);
+
+}
+
+
+
+p {
+
+font-size:17px;
+
+line-height:1.8;
+
+margin-bottom:20px;
+
+}
+
+
+
+.small {
+
+font-size:20px;
+
+}
+
+
+
+/* BUTTONS */
+
+
+button {
+
+border:none;
+
+padding:15px 35px;
+
+border-radius:50px;
+
+background:
+
+linear-gradient(
+135deg,
+#ff8fab,
+#ff5d8f
+);
+
+color:white;
+
+font-size:17px;
+
+font-weight:600;
+
+cursor:pointer;
+
+box-shadow:
+
+0 10px 25px rgba(255,93,143,.3);
+
+transition:.3s;
+
+margin:10px;
+
+}
+
+
+
+button:hover {
+
+transform:translateY(-5px) scale(1.05);
+
+box-shadow:
+
+0 15px 35px rgba(255,93,143,.45);
+
+}
+
+
+
+.button-group {
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+
+
+/* PROGRESS BAR */
+
+
+.progress-container {
+
+margin:30px 0;
+
+}
+
+
+.progress-bar {
+
+height:15px;
+
+background:#ffe0e9;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+
+.progress-fill {
+
+height:100%;
+
+width:0%;
+
+background:
+
+linear-gradient(
+90deg,
+#ff8fab,
+#ff5d8f
+);
+
+border-radius:20px;
+
+animation:load 3s forwards;
+
+}
+
+
+
+@keyframes load {
+
+to {
+
+width:100%;
+
+}
+
+}
+
+
+
+/* MISSION BOX */
+
+
+.mission-box {
+
+background:
+
+rgba(255,214,224,.4);
+
+padding:20px;
+
+border-radius:25px;
+
+margin:25px 0;
+
+}
+
+
+.mission-box p {
+
+margin:8px;
+
+font-size:16px;
+
+}
+
+
+
+/* FINAL DATE PASS */
+
+
+.boarding-pass {
+
+margin-top:25px;
+
+padding:25px;
+
+border-radius:25px;
+
+background:
+
+linear-gradient(
+135deg,
+#fff5f7,
+#fff
+);
+
+border:2px dashed var(--pink);
+
+}
+
+
+.boarding-pass h2 {
+
+font-size:25px;
+
+}
+
+
+.ending {
+
+margin-top:25px;
+
+font-size:18px;
+
+}
+
+
+/* MOBILE DESIGN */
+
+
+@media(max-width:600px){
+
+.card {
+
+padding:35px 20px;
+
+}
+
+
+h1 {
+
+font-size:36px;
+
+}
+
+
+h2 {
+
+font-size:25px;
+
+}
+
+
+p {
+
+font-size:15px;
+
+}
+
+
+button {
+
+width:80%;
+
+}
+
+}
+@keyframes floatHeart {
+
+0% {
+
+transform: translateY(0) rotate(0deg);
+opacity:1;
+
+}
+
+
+100% {
+
+transform: translateY(-100vh) rotate(360deg);
+opacity:0;
+
+}
+
+}
